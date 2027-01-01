@@ -195,3 +195,9 @@ body.rec #title { grid-column: 1; font-size: 54px; }
 body.rec #body { grid-column: 1; font-size: 23px; }
 body.rec #controls { grid-column: 2; grid-row: 1 / 4; margin-top: 0; padding-top: 0; justify-content: center; }
 body.rec #foot { min-height: 60px; }
+
+/* Links between AI Lab episodes */
+.episode-switch { display: flex; align-items: center; gap: 6px; }
+.episode-switch a { font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 600; text-decoration: none; color: var(--cobalt); border: 1.5px solid var(--cobalt-soft); padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
+.episode-switch a.on { background: var(--cobalt-soft); }
+body.rec .episode-switch { display: none; }
